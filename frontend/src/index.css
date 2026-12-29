@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    line-height: 1.65;
+  }
+  /* Generous line height for Telugu and Devanagari scripts */
+  :lang(te),
+  :lang(hi) {
+    line-height: 1.75;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .print-container {
+    box-shadow: none !important;
+    border: none !important;
+  }
+}

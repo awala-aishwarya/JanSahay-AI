@@ -1,0 +1,23 @@
+# Cloud Build configuration for JanSahay AI (Phase 5 & Phase 6)
+# Builds the multi-stage React + FastAPI container and pushes it to Artifact Registry.
+# No secrets are passed as build args or baked into the image.
+
+substitutions:
+  _REGION: asia-south1
+  _AR_REPO: jansahay-repo
+  _IMAGE_NAME: jansahay-ai
+  _TAG: latest
+
+steps:
+  - name: "gcr.io/cloud-builders/docker"
+    args:
+      - "build"
+      - "-t"
+      - "${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_AR_REPO}/${_IMAGE_NAME}:${_TAG}"
+      - "."
+
+images:
+  - "${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_AR_REPO}/${_IMAGE_NAME}:${_TAG}"
+
+options:
+  logging: CLOUD_LOGGING_ONLY

@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "last_verified": "2026-12-28",
+    "verification_method": "Official domain lookup via live search",
+    "note": "Only verified official domains are included. Do not add unverified URLs or fabricated deadlines."
+  },
+  "sources": [
+    {
+      "id": "telangana-epass-main",
+      "label": "Telangana ePASS Official Portal",
+      "url": "https://telanganaepass.cgg.gov.in",
+      "portal": "Telangana ePASS",
+      "summary": "Official portal for Post-Matric/Pre-Matric scholarships, application status tracking, and grievance redressal. Technical helpline listed on portal: 040-23120311 (10:30 AM to 5:00 PM on working days).",
+      "last_verified": "2026-12-28",
+      "verified": true
+    },
+    {
+      "id": "telangana-epass-services",
+      "label": "Telangana ePASS Student Services",
+      "url": "https://tgepass.cgg.gov.in",
+      "portal": "Telangana ePASS",
+      "summary": "Active Telangana ePASS student services and tracking portal.",
+      "last_verified": "2026-12-28",
+      "verified": true
+    },
+    {
+      "id": "nsp-portal",
+      "label": "National Scholarship Portal (NSP)",
+      "url": "https://scholarships.gov.in",
+      "portal": "NSP",
+      "summary": "Centralized portal for One Time Registration (OTR), fresh and renewal scholarship applications, document uploads, and verification status tracking.",
+      "last_verified": "2026-12-28",
+      "verified": true
+    },
+    {
+      "id": "pfms-portal",
+      "label": "PFMS — Public Financial Management System",
+      "url": "https://pfms.nic.in",
+      "portal": "PFMS",
+      "summary": "Ministry of Finance platform used to process DBT scholarship payments and check disbursement status via Know Your Payments.",
+      "last_verified": "2026-12-28",
+      "verified": true
+    },
+    {
+      "id": "uidai-bank-seeding",
+      "label": "UIDAI MyAadhaar — Bank Seeding Status",
+      "url": "https://myaadhaar.uidai.gov.in/bank-seeding-status",
+      "portal": "UIDAI",
+      "summary": "Official portal to check which bank account is currently mapped as Active or Inactive in the NPCI mapper via Aadhaar OTP login.",
+      "last_verified": "2026-12-28",
+      "verified": true
+    },
+    {
+      "id": "npci-base",
+      "label": "NPCI Bharat Aadhaar Seeding Enabler (BASE)",
+      "url": "https://base.npci.org.in",
+      "portal": "NPCI",
+      "summary": "Official NPCI portal for checking Aadhaar mapping status and history in the NPCI mapper used for DBT credits.",
+      "last_verified": "2026-12-28",
+      "verified": true
+    },
+    {
+      "id": "dbt-bharat",
+      "label": "DBT Bharat Portal",
+      "url": "https://dbtbharat.gov.in",
+      "portal": "DBT Bharat",
+      "summary": "Official Direct Benefit Transfer portal describing the Aadhaar Seeding and DBT Mandate consent form.",
+      "last_verified": "2026-12-28",
+      "verified": true
+    },
+    {
+      "id": "telangana-prajavani",
+      "label": "Telangana Prajavani Grievance Portal",
+      "url": "https://prajavani.cgg.gov.in",
+      "portal": "Telangana Prajavani",
+      "summary": "Official Government of Telangana online grievance redressal portal for state-level petitions and reminders.",
+      "last_verified": "2026-12-28",
+      "verified": true
+    },
+    {
+      "id": "cpgrams-portal",
+      "label": "CPGRAMS — Central Grievance Portal",
+      "url": "https://pgportal.gov.in",
+      "portal": "CPGRAMS",
+      "summary": "Centralised Public Grievance Redress and Monitoring System for Central Government Ministries and Departments.",
+      "last_verified": "2026-12-28",
+      "verified": true
+    }
+  ],
+  "schemes": [
+    {
+      "id": "telangana_epass",
+      "name": "Telangana ePASS (Post-Matric / Pre-Matric)",
+      "portal": "Telangana ePASS",
+      "source_ids": [
+        "telangana-epass-main",
+        "telangana-epass-services",
+        "uidai-bank-seeding",
+        "npci-base",
+        "dbt-bharat",
+        "telangana-prajavani",
+        "cpgrams-portal"
+      ]
+    },
+    {
+      "id": "nsp",
+      "name": "National Scholarship Portal (NSP)",
+      "portal": "NSP",
+      "source_ids": [
+        "nsp-portal",
+        "pfms-portal",
+        "uidai-bank-seeding",
+        "npci-base",
+        "dbt-bharat",
+        "cpgrams-portal"
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Other / Unsure Scholarship Scheme",
+      "portal": "General",
+      "source_ids": [
+        "uidai-bank-seeding",
+        "npci-base",
+        "pfms-portal",
+        "cpgrams-portal"
+      ]
+    }
+  ],
+  "recovery_pathways": {
+    "defective_self_rectification": {
+      "label": "Defective / Pending Shortfall — Online Self-Rectification Window",
+      "steps": [
+        "Re-upload valid certificates (such as MeeSeva certificates for Telangana ePASS) or correct flagged fields via Candidate Login.",
+        "Notify the College INO (Institute Nodal Officer) or Principal to re-verify the updated application online."
+      ]
+    },
+    "payment_pfms_npci": {
+      "label": "Payment Failed / PFMS Rejected — Banking and NPCI Remediation",
+      "steps": [
+        "Check Aadhaar Bank Seeding Status on myaadhaar.uidai.gov.in or NPCI BASE (base.npci.org.in). Linking Aadhaar for KYC is separate from NPCI mapper seeding for DBT.",
+        "If status is Inactive, Not Seeded, or points to an old bank, submit a physical NPCI-DBT Seeding Consent Form at the active bank branch with a self-attested Aadhaar copy and passbook."
+      ]
+    },
+    "formally_rejected_escalation": {
+      "label": "Formally Rejected (Edit Locked) — Administrative / Offline Escalation",
+      "steps": [
+        "Step 1: Ask the College Principal or INO to check remarks inside the Institutional Login.",
+        "Step 2: Submit a physical petition with supporting documents to the District Welfare Officer (SC/ST/BC/Minority).",
+        "Step 3: If unresolved, escalate through ePASS Grievance (for Telangana ePASS), Telangana Prajavani (prajavani.cgg.gov.in), or CPGRAMS (pgportal.gov.in for Central/NSP schemes)."
+      ]
+    },
+    "eligibility_or_uncertain": {
+      "label": "Eligibility Restriction or Uncertain Status — Needs Confirmation",
+      "steps": [
+        "Confirm the exact remark and application status inside the official scholarship portal or with the College INO/Principal.",
+        "Do not assume recovery is guaranteed; verify scheme-specific eligibility rules directly from official portal guidelines."
+      ]
+    }
+  }
+}
